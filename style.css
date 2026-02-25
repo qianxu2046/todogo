@@ -1,0 +1,126 @@
+body {
+    font-family: 'SF Pro Text', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+    background-color: #f2f2f7; /* Apple's light gray background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #1c1c1e; /* Dark text color */
+}
+
+.container {
+    background-color: #ffffff; /* White card background */
+    padding: 30px;
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #1c1c1e; /* Dark text for headings */
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.motivation-quote {
+    text-align: center;
+    color: #8e8e93; /* Light gray for subtle quote */
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #d1d1d6; /* Light gray border */
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+#taskInput:focus {
+    border-color: #007aff; /* Apple Blue on focus */
+}
+
+#addTaskBtn {
+    background-color: #007aff; /* Apple Blue button */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-left: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#addTaskBtn:hover {
+    background-color: #005ce6; /* Darker blue on hover */
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f8f8f8; /* Slightly off-white for list items */
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-size: 17px;
+    color: #3a3a3c;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); /* Very subtle shadow for list items */
+    transition: all 0.2s ease-in-out;
+}
+
+#taskList li:last-child {
+    margin-bottom: 0;
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    color: #8e8e93; /* Gray out completed tasks */
+    background-color: #e5e5ea;
+}
+
+#taskList li .task-text {
+    flex-grow: 1;
+    cursor: pointer; /* Indicate it's clickable to toggle completion */
+}
+
+#taskList li .delete-btn {
+    background-color: #ff3b30; /* Apple Red for delete button background */
+    color: white;
+    border: none;
+    border-radius: 50%; /* Make it circular */
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 15px;
+    line-height: 1;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#taskList li .delete-btn:hover {
+    background-color: #cc0000;
+}
